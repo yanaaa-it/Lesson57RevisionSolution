@@ -5,9 +5,13 @@
 // Дана математическая прямоугольная матрица размером N на M.
 // Необходимо разработать функцию (или программу), которая 
 // вычисляет среднее арифметическое ненулевых элементов матрицы.
+// 
+// 
 //O(n*m)
 double calculate_arithmetical_mean_of_nonzero_elements(int matrix[DEFAULT_SIZE][DEFAULT_SIZE], int n, int m){
-	
+	if (n <= 0 || m <= 0) {
+		return -1;
+	}
 	double sum = 0;
 	int count = 0;
 	for (int i = 0; i < n; ++i)
@@ -21,12 +25,8 @@ double calculate_arithmetical_mean_of_nonzero_elements(int matrix[DEFAULT_SIZE][
 
 		}
 	}
-	if (n <= 0 || m <= 0) {
-		return -1;
-	}
-	if (count == 0) {
-		return 0;
-	}
-	return sum/count;
+	
+	
+	return count!=0?count:0;
 }
  

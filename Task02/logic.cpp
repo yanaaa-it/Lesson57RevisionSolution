@@ -8,7 +8,7 @@
 // расположенных на главной и побочной диагоналях.
 //O(n)
 int sum_main_and_second_diagonales_elements(int matrix[DEFAULT_SIZE][DEFAULT_SIZE], int n) {
-	if (n <= 0) {
+	if (n <= 1) {
 		return -1;
 	}
 	int sum  = 0;
